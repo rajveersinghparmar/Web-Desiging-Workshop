@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Attributes and Input Validation</title>
+</head>
+<body>
+<form>
+<fieldset>
+<input type="text" placeholder="Full name" required><br><br>
+<input type="email" placeholder="you@college.edu" required><br><br>
+<input type="tel" placeholder="10-digit mobile number" pattern="0-9" required><br><br>
+<input type="password" placeholder="Min 6 characters" maxlength="6"  required><br><br>
+<input type="number" placeholder="Age (17+)" required min="18" max="30"><br><br>
+<button>Register</button>
+</fieldset>
+</form>
+</body>
+</html>
